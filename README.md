@@ -187,7 +187,7 @@ Example successful response:
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-github-repository-url>
+git clone https://github.com/Devikachandran04/TaskFlow-MERN.git
 cd TaskFlow
 ```
 
